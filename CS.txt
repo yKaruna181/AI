@@ -1,0 +1,4 @@
+types of AI
+*Narrow ai
+*General ai
+*Super ai
